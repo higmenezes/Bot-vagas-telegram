@@ -7,53 +7,52 @@
 
 # ---------------------------------------------------------------- seu perfil
 perfil:
-  nome: "Caio"                   # aparece na saudação do bot
-  cargo: "Desenvolvedor Front-end"   # aparece nas mensagens e na pesquisa de salário
+  nome: "Higson"                   # aparece na saudação do bot
+  cargo: "QA Automation Engineer"   # aparece nas mensagens e na pesquisa de salário
 
   # Palavras que o TÍTULO da vaga precisa ter (pelo menos uma). Filtra o assunto.
   # Vale o começo da palavra: "desenvolv" pega desenvolvedor, desenvolvedora, desenvolvimento.
-  palavras_titulo: [front-end, frontend, front end, react, desenvolvedor front, web developer]
+  palavras_titulo: [QA Automation, QA Engineer, PlayWright]
 
   # Termos pesquisados em cada site (Gupy, LinkedIn…). Poucos e certeiros funcionam melhor.
   termos_busca:
-    - Desenvolvedor Front-end
-    - Desenvolvedor React
-    - Front-end Developer
+    - QA Automation
+    - QA Engineer
+    - Playwright
 
   # Nível principal que você procura: junior, pleno ou senior
-  nivel: pleno
+  nivel: Junior
   # Outros níveis aceitos, mas só com nota alta (chegam num bloco separado). Deixe {} para nenhum.
-  niveis_extras:
+  niveis_extras: Pleno
     senior: 90
 
   # Suas habilidades e o peso de cada uma (quanto mais importante, maior o peso — use 1 a 8)
   habilidades:
-    react: 8
-    typescript: 8
-    javascript: 5
-    next.js: 5
-    css: 4
-    tailwind: 3
-    jest: 3
-    figma: 2
-    git: 1
+    Playwright: 8
+    Python: 8
+    Claude: 5
+    Postman: 5
+    JMeter: 4
+    Jira: 3
+    K6: 3
+    Azure DevOps: 4
+    Git: 2
 
   # O que você NÃO sabe e costuma aparecer nas vagas → desconta pontos e aparece em "O que falta"
   # (formato  termo: nome bonito)
   lacunas:
-    angular: Angular
-    vue: Vue.js
-    react native: React Native (mobile)
-    flutter: Flutter
+    JavaScript: JavaScript
+    TypeScript: TypeScript
+    C++: C++
 
   # Área de negócio em que você tem experiência (dá +10 se a vaga for dessa área)
   dominio:
-    nome: "e-commerce"
-    palavras: [e-commerce, ecommerce, varejo, marketplace, loja virtual]
+    nome: "QA Automation"
+    palavras: [QA Automation, QA Engineer, varejo, marketplace, loja virtual]
 
   # Seu inglês: basico, intermediario, avancado ou fluente.
   # Vagas que EXIGEM um nível acima do seu (não só "desejável") são descartadas.
-  ingles: basico
+  ingles: fluente
 
   # Tipos de contrato que você aceita: CLT, PJ, cooperado, estágio, temporário
   # Vagas que não dizem o tipo sempre passam.
@@ -64,17 +63,16 @@ perfil:
   afirmativas: []
 
   # Faixa salarial de referência (aparece no botão "Pesquisar salário")
-  salario: { clt: [7000, 10000], pj: [10000, 14000] }
+  salario: { clt: [7000, 20000], pj: [10000, 25000] }
 
 # ---------------------------------------------------------------- onde você aceita trabalhar
 localizacao:
   # Remoto no Brasil todo sempre vale. Híbrido/presencial só nestas cidades:
-  cidade: Curitiba
-  estado: Paraná
-  regiao: [curitiba, são josé dos pinhais, sao jose dos pinhais, colombo, pinhais, araucária,
-           campo largo, almirante tamandaré, fazenda rio grande]
+  cidade: São Paulo
+  estado: São Paulo
+  regiao: [São Paulo]
   fuso_horario: -3               # horas em relação a UTC (Brasília = -3)
-  aceitar_exterior: false        # true = aceita vagas remotas de empresas de fora
+  aceitar_exterior: true        # true = aceita vagas remotas de empresas de fora
 
 # ---------------------------------------------------------------- notas de corte (0–100)
 notas:
