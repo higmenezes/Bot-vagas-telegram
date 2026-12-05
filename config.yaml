@@ -23,8 +23,7 @@ perfil:
   # Nível principal que você procura: junior, pleno ou senior
   nivel: Junior
   # Outros níveis aceitos, mas só com nota alta (chegam num bloco separado). Deixe {} para nenhum.
-  niveis_extras: Pleno
-    senior: 90
+  niveis_extras: {senior: 90}
 
   # Suas habilidades e o peso de cada uma (quanto mais importante, maior o peso — use 1 a 8)
   habilidades:
