@@ -12,18 +12,20 @@ perfil:
 
   # Palavras que o TÍTULO da vaga precisa ter (pelo menos uma). Filtra o assunto.
   # Vale o começo da palavra: "desenvolv" pega desenvolvedor, desenvolvedora, desenvolvimento.
-  palavras_titulo: [QA Automation, QA Engineer, PlayWright]
+  palavras_titulo: [QA, Quality Assurance, Analista de Teste, Test, SDET, PlayWright]
 
   # Termos pesquisados em cada site (Gupy, LinkedIn…). Poucos e certeiros funcionam melhor.
   termos_busca:
     - QA Automation
     - QA Engineer
+    - Analista de QA
+    - Analista de Testes
     - Playwright
 
   # Nível principal que você procura: junior, pleno ou senior
   nivel: Junior
   # Outros níveis aceitos, mas só com nota alta (chegam num bloco separado). Deixe {} para nenhum.
-  niveis_extras: {senior: 90}
+  niveis_extras: {pleno: 90, senior: 90}
 
   # Suas habilidades e o peso de cada uma (quanto mais importante, maior o peso — use 1 a 8)
   habilidades:
@@ -40,6 +42,12 @@ perfil:
   # O que você NÃO sabe e costuma aparecer nas vagas → desconta pontos e aparece em "O que falta"
   # (formato  termo: nome bonito)
   lacunas:
+  
+    Cypress: Cypress
+    Selenium: Selenium
+    SQL: SQL
+    Docker: Docker
+    Java: Java
     JavaScript: JavaScript
     TypeScript: TypeScript
     C++: C++
@@ -47,7 +55,7 @@ perfil:
   # Área de negócio em que você tem experiência (dá +10 se a vaga for dessa área)
   dominio:
     nome: "QA Automation"
-    palavras: [QA Automation, QA Engineer, varejo, marketplace, loja virtual]
+    palavras: [QA Automation, QA Engineer]
 
   # Seu inglês: basico, intermediario, avancado ou fluente.
   # Vagas que EXIGEM um nível acima do seu (não só "desejável") são descartadas.
